@@ -1,0 +1,7 @@
+#SVATTT 2016
+Chào mọi người, hôm nay là ngày thứ 4 kể từ khi vòng loại cuộc thi SVATTT 2016 kết thúc :v Do chưa thấy ai đăng write-up bài betacaro nên mình đăng chơi vậy :)) 
+Lần đầu tiên đọc qua bài này và netcat vào chơi thử, mình nghĩ trong đầu : " Wtf kiểu mã hóa clgt!!! Thôi chắc là 1 kiểu mã hóa nào đó ai cũng biết trừ mình ra vậy :(( Vậy thì làm thế nào được nhỉ ? ". Cái hay của bài này ở chỗ là mình được chọn tùy ý đánh trước hoặc đánh sau vậy nên mình cũng nghĩ lúc đầu là hãy để AI vs AI :D Tuy nhiên lúc làm thì không phải như thế :lol: chương trình này cũng biết đánh ván sau khác nước ván trước nên cách này đổ bể luôn :( Đến đây thì mình cũng nghĩ đến cách cuối cùng là xây map để đánh thôi :) Đến khi làm mình mới biết bài betacaro này đòi hỏi phải xây 1 map khá rộng vì 2 ván đầu tiên, người chơi có thể thắng bằng cách đánh 5 nước dọc liên tiếp nhưng ván thứ 3 thì sẽ luôn bị chặn nếu đánh nước cũ :) Nói thêm là đề yêu cầu thắng 2 trên 3 ván nhưng thực chất là win 2 trên 3 ván vẫn chưa get được flag và vào ván cuối thì AI sẽ đánh kiểu câu giờ ( thực chất ván nào cũng đánh thế thôi :v ) và chặn cái nước thắng bạn đánh 2 ván trước nên ý chính mình muốn nói ở đây ( mình nói dài dòng v~ :D ) là phải thắng cả 3 ván :v 
+Dài dòng thế đủ rồi :v Đến đây mọi người tự giải được rồi :v Nếu lười quá thì lấy luôn cái map của mình ở [đây](https://github.com/Mataaaa/SVATTT/blob/master/betacaro.txt) cũng được :) 
+
+Sau khi thắng 3 ván :)) bạn sẽ get dc flag là SVATTT{W3lc0m3_t0_****!} ! Good luck :) 
+Note : Ai có cách hay hơn xin chỉ giáo mình ạ :) 
